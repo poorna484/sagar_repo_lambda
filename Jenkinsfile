@@ -9,7 +9,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/poorna484/sagar_repo_lambda.git'
+                git branch: 'main', url: 'https://github.com/poorna484/sagar_repo_lambda.git'
             }
         }
 
